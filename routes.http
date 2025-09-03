@@ -1,0 +1,24 @@
+GET  http://localhost:3000/videos?search=
+
+###
+POST http://localhost:3000/videos
+Content-Type: application/json
+
+{
+    "title": "Video 03",
+    "description": "Esse é o video 03",
+    "duration": 180
+}
+
+###
+PUT http://localhost:3000/videos/1f3b0301-25b6-4d36-919c-66435b6ff48f
+Content-Type: application/json
+
+{
+    "title": "Video Node",
+    "description": "Esse é o video node",
+    "duration": 180
+}
+
+###
+DELETE http://localhost:3000/videos/38d4ab25-9147-4eaf-bf9e-73f184f12d65
